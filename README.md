@@ -8,7 +8,7 @@ JavaScript | TypeScript | React | NextJS | NodeJS | Express | TDD (Jest and Play
 <h3>About Me</h3>
 
 - Software Developer at Ace Aquatec
-- I am currently working on a bespoke Estimator application
+- I am currently working on a bespoke Investment Estimator application
 - Full-Stack Software Engineering (Certified)
 - MEng Electrical and Telecommunication Engineering
 - BEng Electrical and Electronics Engineering (2:1)
